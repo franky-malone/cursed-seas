@@ -18,7 +18,7 @@
 
 ## Development and verification
 
-- Keep changes compatible with Docusaurus 3.10.2 and the existing classic preset. Use Node.js 20 for parity with GitHub Actions. Avoid unnecessary dependencies.
+- Keep changes compatible with Docusaurus 3.10.2 and the existing classic preset. Use Node.js 24.22.3 LTS for parity with GitHub Actions. Avoid unnecessary dependencies.
 - Keep changes scoped to the explicit request. Refactor unrelated code, reorganize directories, update dependencies, or change shared styles only when explicitly requested.
 - Reuse the components in `src/components/` for the interactive map, initiative tracker, travel diary, cookie consent, and clickable portraits. Use `src/css/custom.css` for authorized shared style changes and follow the existing CSS module patterns for component-specific styles. Preserve the portrait classes used by `ClickableNpcImages`.
 - Verify internal links against the target page's actual route and check image paths and filenames with exact casing. Docs are served at the site root under the GitHub Pages base path `/cursed-seas/`. Use Docusaurus `Link` for internal JSX navigation and `useBaseUrl` for public asset URLs where appropriate.
@@ -26,18 +26,20 @@
 
 ## Codex Cloud development environment
 
-When working in the configured `cursed-seas` Codex Cloud environment:
+When working in the configured `cursed-seas-node24` Codex Cloud environment:
 
 - Use `/workspace/cursed-seas` as the working directory.
-- Run Node.js, npm, npx and Docusaurus commands through `/workspace/.cursed-seas-tools/with-node20`.
-- The configured runtime is Node.js 20.20.2 and npm 10.8.2.
+- Run Node.js, npm, npx and Docusaurus commands through `/workspace/.cursed-seas-tools/with-node24`.
+- The configured runtime is Node.js 24.22.3 LTS and npm 11.19.1.
 - Project dependencies are preinstalled during environment preparation.
 - Use the following command to validate the production build:
   ```
-  /workspace/.cursed-seas-tools/with-node20 npm run build
+  /workspace/.cursed-seas-tools/with-node24 npm run build
   ```
 - If the launcher or dependencies are missing, report the environment configuration issue.
 - These instructions apply only to the configured Codex Cloud environment. Local development and GitHub Actions should continue using their existing workflows.
+
+The previous `cursed-seas` Node.js 20 environment is retained temporarily for rollback. It is incompatible with the new engine requirement unless the migration is reverted.
 
 ## GitHub workflow
 
