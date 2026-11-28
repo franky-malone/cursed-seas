@@ -24,6 +24,21 @@
 - Verify internal links against the target page's actual route and check image paths and filenames with exact casing. Docs are served at the site root under the GitHub Pages base path `/cursed-seas/`. Use Docusaurus `Link` for internal JSX navigation and `useBaseUrl` for public asset URLs where appropriate.
 - Run `npm ci` when dependencies need to be installed, then run `npm run build` when the environment permits. Fix broken links or build errors introduced by the change. If the local build is unavailable, perform the available static checks and report the blocker and which verification steps could not be completed. Report a build or test as passing only after it has run successfully.
 
+## Codex Cloud development environment
+
+When working in the configured `cursed-seas` Codex Cloud environment:
+
+- Use `/workspace/cursed-seas` as the working directory.
+- Run Node.js, npm, npx and Docusaurus commands through `/workspace/.cursed-seas-tools/with-node20`.
+- The configured runtime is Node.js 20.20.2 and npm 10.8.2.
+- Project dependencies are preinstalled during environment preparation.
+- Use the following command to validate the production build:
+  ```
+  /workspace/.cursed-seas-tools/with-node20 npm run build
+  ```
+- If the launcher or dependencies are missing, report the environment configuration issue.
+- These instructions apply only to the configured Codex Cloud environment. Local development and GitHub Actions should continue using their existing workflows.
+
 ## GitHub workflow
 
 - Make changes on a descriptively named branch based on `main`. Respect branch protection and avoid working, committing, or pushing directly on `main`.
