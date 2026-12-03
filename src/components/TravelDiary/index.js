@@ -248,6 +248,22 @@ export function DiaryEntry({
     explicitlyControlled || defaultOpen;
 
   const isActive = activeId === id;
+  const [copyStatus, setCopyStatus] = useState('');
+  const [manualLink, setManualLink] = useState('');
+
+  const copyLink = async () => {
+    const url = new URL(window.location.pathname, window.location.origin);
+    url.hash = id;
+
+    try {
+      await navigator.clipboard.writeText(url.href);
+      setManualLink('');
+      setCopyStatus('Link copied');
+    } catch {
+      setManualLink(url.href);
+      setCopyStatus('Copy the link below');
+    }
+  };
 
   return (
     <article
@@ -274,10 +290,34 @@ export function DiaryEntry({
           )}
         </div>
 
-        <span className={styles.dayLabel}>
-          Day {day}
-        </span>
+        <div className={styles.entryActions}>
+          <span className={styles.dayLabel}>
+            Day {day}
+          </span>
+          <button
+            type="button"
+            className={styles.actionButton}
+            aria-label={`Copy link to ${date}`}
+            onClick={(event) => {
+              event.stopPropagation();
+              void copyLink();
+            }}
+          >
+            Copy link
+          </button>
+        </div>
       </header>
+
+      <div className={styles.copyStatus} role="status">{copyStatus}</div>
+      {manualLink && (
+        <input
+          className={styles.permalink}
+          aria-label={`Link to ${date}`}
+          value={manualLink}
+          readOnly
+          onFocus={(event) => event.currentTarget.select()}
+        />
+      )}
 
       {!open && preview && (
         <div className={styles.preview}>
