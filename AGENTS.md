@@ -39,8 +39,6 @@ When working in the configured `cursed-seas-node24` Codex Cloud environment:
 - If the launcher or dependencies are missing, report the environment configuration issue.
 - These instructions apply only to the configured Codex Cloud environment. Local development and GitHub Actions should continue using their existing workflows.
 
-The previous `cursed-seas` Node.js 20 environment is retained temporarily for rollback. It is incompatible with the new engine requirement unless the migration is reverted.
-
 ## GitHub workflow
 
 - Make changes on a descriptively named branch based on `main`. Respect branch protection and avoid working, committing, or pushing directly on `main`.
