@@ -15,7 +15,7 @@ sidebar_position: 3
 
 ## Overview
 
-**Inus**, known in [Orchiva](/orchiva/) as **the Pale One**, is a member of the [Order of the White Scale](/factions/order-of-the-white-scale.md.
+**Inus**, known in [Orchiva](/orchiva/) as **the Pale One**, is a member of the [Order of the White Scale](/factions/order-of-the-white-scale.md).
 
 He offered guidance and comfort to those approaching death and occasionally assisted [Sister Unvera](./sister-unvera) in caring for the sick.
 
@@ -35,15 +35,15 @@ Inus was eventually revealed to be a **Deva**, an angelic servant of [Kelemvor](
 
 He had been sent to Orchiva with a specific mission: **destroy the book** responsible for the unfolding events.
 
-However, Kelemvor had also commanded him not to interfere in mortal affairs.
-
-This restriction explained Inus's seemingly passive behavior throughout the crisis. His inability to intervene was not the result of indifference, but rather obedience to the divine instructions he had received.
+Kelemvor forbade Inus from intervening before the crisis broke out. He could neither force events to unfold nor accuse anyone to bring the matter to a head. These restrictions explained his apparent passivity before the battle.
 
 ## The Liberation of Orchiva
 
+Once the battle began, Inus joined the fight. With the Fellowship shielding him from the insects, he broke the protection around the cursed book, seized it, and jumped through the portal.
+
 Following the defeat of the [Chitter King](/orchiva/creatures/chitter-king), Inus appeared before the Farbound Fellowship amid globes of lightning.
 
-He congratulated the adventurers on their victory and apologized for his inability to assist them directly.
+He congratulated the adventurers on their victory and apologized for keeping his true identity and mission from them.
 
 As recognition of their actions, Inus offered each member of the fellowship a **boon from Kelemvor**.
 

@@ -37,9 +37,9 @@ His position made him an important figure in a city devastated by disease and th
 
 Lucien is a descendant of [Abenthy](./abenthy), the famous bard whose compositions and hidden possessions remain part of Orchiva's history.
 
-Following the defeat of the [Chitter King](/orchiva/creatures/chitter-king.md), Lucien revealed that the lute previously believed to have been stolen was a fake. He also possessed the key to [Abenthy's secret room](/orchiva/places/abenthy-s-secret-room.md).
+Following the defeat of the [Chitter King](/orchiva/creatures/chitter-king.md), Lucien said he believed the stolen lute was a fake because he thought the genuine instrument was in [Abenthy's secret room](/orchiva/places/abenthy-s-secret-room.md), to which he held the key.
 
-Lucien subsequently guided the Farbound Fellowship to [Abenthy's Secret Room](/orchiva/places/abenthy-s-secret-room), where they discovered clues concerning the [Moonweaver's Lute](/important-items/the-moonweaver-s-lute.md), the [Belmont family](/factions/belmont-family/belmont-family.md), and the [Cursed Islands](/regions/cursed-islands.md).
+Lucien subsequently guided the Farbound Fellowship to [Abenthy's Secret Room](/orchiva/places/abenthy-s-secret-room), where they discovered clues concerning the [Moonweaver's Lute](/important-items/the-moonweaver-s-lute.md), the [Belmont family](/factions/belmont-family/belmont-family.md), and the [Cursed Islands](/regions/cursed-islands.md). Kespien discovered that the lute in the chamber was an imitation disguised by an illusion. The old lute stolen from the theater was the genuine instrument.
 
 ## The Liberation of Orchiva
 

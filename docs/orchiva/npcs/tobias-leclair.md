@@ -9,7 +9,7 @@ sidebar_position: 30
 
 He persuaded [Maximilian](./maximilian) to steal the instrument in exchange for expensive alcohol and a book of love poems.
 
-According to [Thomas](./thomas), Tobias bore an uncanny resemblance to [John](/other-npcs/john), a merchant whom the Farbound Fellowship had encountered on several previous occasions.
+[Thomas](./thomas) encountered the merchant under the name Tobias LeClair.
 
 ## The Theft of Abenthy's Lute
 
@@ -17,10 +17,8 @@ During his visit to Orchiva, Tobias arranged for Maximilian to obtain Abenthy's 
 
 Rather than acquiring the instrument himself, he offered Maximilian gifts in exchange for stealing it.
 
-His reasons for wanting the lute remain unknown.
+The stolen instrument was the genuine [Moonweaver's Lute](/important-items/the-moonweaver-s-lute.md). Tobias's reasons for wanting it remain unknown. The Farbound Fellowship suspects he may have it, but its current whereabouts are unknown.
 
 ## Resemblance to John
 
-According to Thomas's recollections, Tobias LeClair looked exactly like John, a traveling merchant previously encountered by the Farbound Fellowship.
-
-Whether Tobias and John are the same individual, or whether their identical appearances have another explanation, remains uncertain.
+When [Kespien](/players/kespien-belmont/) examined Thomas's memories, he recognized that Tobias looked exactly like [John](/other-npcs/john), a traveling merchant previously encountered by the Farbound Fellowship. The party suspects that Tobias may be Tom Lancil. The connection between the three names remains unconfirmed.

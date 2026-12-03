@@ -29,7 +29,7 @@ Abenthy is believed to have lived or died in [Orchiva](/orchiva/), where traces 
 
 ## Legacy
 
-Abenthy left behind a hidden chamber in Orchiva containing smut, treasures and a lute known as the [Moonweaver's Lute](/important-items/the-moonweaver-s-lute.md).
+Abenthy left behind a hidden chamber in Orchiva containing smut, treasures and an illusion-disguised imitation of the [Moonweaver's Lute](/important-items/the-moonweaver-s-lute.md).
 
 His compositions and possessions suggest that his legacy extends beyond his music, although the meaning of many of the clues he left behind remains uncertain.
 
