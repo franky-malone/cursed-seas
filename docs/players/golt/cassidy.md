@@ -19,7 +19,7 @@ sidebar_position: 2
 | **Mother** | [Alara](/players/golt/alara-deceased-wife) |
 | **Brother** | [Bant](/players/golt/bant) |
 | **Age** | 13 |
-| **Current Status** | Alive |
+| **Current Status** | Presumed alive |
 | **Last Seen** | With [Amirah Sephira Al-Marish](/amirah-s-domains/amirah-sephira-al-marish) |
 
 **Cassidy** is the daughter of [Golt](/players/golt/) and [Alara](/players/golt/alara-deceased-wife), and the younger sister of [Bant](/players/golt/bant).
@@ -62,7 +62,7 @@ Although Golt failed to rescue his daughter, the encounter answered one question
 
 **Cassidy was alive.**
 
-Her exact circumstances, why she is with Amirah, and what happened to her during the years following her kidnapping remain unknown.
+Her current whereabouts, why she was with Amirah, and what happened to her during the years following her kidnapping remain unknown.
 
 ---
 
