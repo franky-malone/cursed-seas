@@ -5,7 +5,9 @@ import React, {
   useState,
 } from 'react';
 
-import useBaseUrl from '@docusaurus/useBaseUrl';
+import Link from '@docusaurus/Link';
+import {useLocation} from '@docusaurus/router';
+import useBrokenLinks from '@docusaurus/useBrokenLinks';
 
 import styles from './styles.module.css';
 
@@ -31,7 +33,19 @@ const CURRENT_DAY = {
   id: 'mar-20',
 };
 
+export function CurrentDayLink() {
+  return (
+    <Link
+      className={styles.currentDayButton}
+      to={`${CURRENT_DAY.url}#${CURRENT_DAY.id}`}
+    >
+      Go to current day →
+    </Link>
+  );
+}
+
 export function TravelDiary({children}) {
+  const {hash, key} = useLocation();
   const [openEntries, setOpenEntries] = useState(new Set());
   const [activeId, setActiveId] = useState(null);
 
@@ -107,32 +121,29 @@ export function TravelDiary({children}) {
    * automatically open that diary entry.
    */
   useEffect(() => {
-    if (typeof window === 'undefined') {
+    const id = hash.slice(1);
+    if (!id) {
       return;
     }
 
-    const hash = window.location.hash.replace('#', '');
-
-    if (!hash) {
-      return;
-    }
-
-    const element = document.getElementById(hash);
+    const element = document.getElementById(id);
 
     if (!element) {
       return;
     }
 
-    setEntryOpen(hash, true);
-    setActiveId(hash);
+    setEntryOpen(id, true);
+    setActiveId(id);
 
-    setTimeout(() => {
+    const scrollTimer = setTimeout(() => {
       element.scrollIntoView({
         behavior: 'smooth',
         block: 'start',
       });
     }, 100);
-  }, []);
+
+    return () => clearTimeout(scrollTimer);
+  }, [hash, key]);
 
   return (
     <TravelDiaryContext.Provider
@@ -160,8 +171,6 @@ export function DiaryNav({days}) {
     expandAll,
     collapseAll,
   } = useContext(TravelDiaryContext);
-
-  const currentDayUrl = useBaseUrl(CURRENT_DAY.url);
 
   return (
     <div className={styles.navWrapper}>
@@ -196,12 +205,7 @@ export function DiaryNav({days}) {
         </div>
 
         <div className={styles.navBottom}>
-          <a
-            className={styles.currentDayButton}
-href={`${currentDayUrl}#${CURRENT_DAY.id}`}
-          >
-            Go to current day →
-          </a>
+          <CurrentDayLink />
 
           <div className={styles.navActions}>
             <button
@@ -235,6 +239,8 @@ export function DiaryEntry({
   children,
   defaultOpen = false,
 }) {
+  useBrokenLinks().collectAnchor(id);
+
   const {
     openEntries,
     activeId,
