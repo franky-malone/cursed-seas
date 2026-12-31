@@ -18,7 +18,7 @@ When the party tried to reassure her and help her remember, she turned on them a
 
 | Name | Relationship |
 |---|---|
-| [Count Virgula](/players/count-virgula/count-virgula) | Virgula recognized Elira as the maiden who tended his wounds and showed him kindness while Queen Sanderia held him prisoner. |
+| [Count Virgula](../../players/count-virgula/count-virgula.md) | Virgula recognized Elira as the maiden who tended his wounds and showed him kindness while Queen Sanderia held him prisoner. |
 
 ## Travel's Diary
 
