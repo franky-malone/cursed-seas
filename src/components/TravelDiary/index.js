@@ -30,7 +30,7 @@ const TravelDiaryContext = createContext(null);
  */
 const CURRENT_DAY = {
   url: '/travel-s-diary/1500/march-current-month',
-  id: 'mar-20',
+  id: 'mar-23',
 };
 
 export function CurrentDayLink() {
